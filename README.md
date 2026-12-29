@@ -36,7 +36,7 @@ Apply the necessary finishing operations and save the completed 3D model.
 
 Output:
 
-<img width="1587" height="829" alt="image" src="https://github.com/user-attachments/assets/34c298d5-59de-429f-a866-d8fea113caae" /> <br>
+<img width="1600" height="898" alt="image" src="https://github.com/user-attachments/assets/f5745237-7c8b-4236-bd37-2a69aae2b806" />
 
 Result:
 
